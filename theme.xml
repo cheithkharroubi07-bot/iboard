@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.iBoard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#34C759</item>
+        <item name="android:windowBackground">#ECF6EF</item>
+    </style>
+</resources>
